@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Beautifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JSON Beautifier</h1>
+        <div class="input-section">
+            <h2>Input JSON</h2>
+            <textarea id="jsonInput" placeholder="Paste your JSON here..."></textarea>
+            <div class="controls">
+                <button id="beautifyBtn">Beautify JSON</button>
+                <button id="clearBtn">Clear</button>
+                <button id="copyBtn">Copy Result</button>
+            </div>
+        </div>
+        <div class="output-section">
+            <h2>Beautified JSON</h2>
+            <pre id="jsonOutput"></pre>
+        </div>
+        <div id="errorMessage" class="error-message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
